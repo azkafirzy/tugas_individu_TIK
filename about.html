@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Azka Firzy Santoso</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f7f9f7;
+      --white: #ffffff;
+      --accent: #3d8b6f;
+      --accent-light: #e8f4ef;
+      --text: #1e2d24;
+      --muted: #6b7f73;
+      --border: #d4e8de;
+      --radius: 14px;
+    }
+
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg); color: var(--text); }
+
+    nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      position: sticky; top: 0; z-index: 100;
+    }
+    .nav-brand { font-weight: 700; font-size: 15px; color: var(--accent); margin-right: auto; padding: 16px 0; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; padding: 6px 12px; border-radius: 8px; transition: background 0.15s, color 0.15s; }
+    nav a:hover, nav a.active { background: var(--accent-light); color: var(--accent); }
+
+    .page-header {
+      background: linear-gradient(160deg, var(--accent) 0%, #2e6b54 100%);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .page-header h1 { font-size: 24px; font-weight: 700; letter-spacing: -0.4px; }
+    .page-header p { font-size: 14px; opacity: 0.8; margin-top: 6px; }
+
+    .container { max-width: 760px; margin: 32px auto; padding: 0 20px; display: flex; flex-direction: column; gap: 16px; }
+
+    .card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+    .card-title { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); margin-bottom: 14px; }
+    .card p { font-size: 15px; line-height: 1.75; color: var(--muted); }
+
+    .data-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .data-list li {
+      display: flex;
+      align-items: baseline;
+      gap: 0;
+      font-size: 15px;
+    }
+    .data-list .label { color: var(--muted); font-size: 13px; font-weight: 500; width: 110px; flex-shrink: 0; }
+    .data-list .value { color: var(--text); font-weight: 500; }
+
+    .hobi-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+    .hobi-tag {
+      background: var(--accent-light);
+      color: var(--accent);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    footer { text-align: center; padding: 20px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--border); margin-top: 16px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <span class="nav-brand">Azka Firzy</span>
+    <a href="index.html">Home</a>
+    <a href="about.html" class="active">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="referensi.html">Referensi</a>
+    <a href="history.html">History</a>
+  </nav>
+
+  <div class="page-header">
+    <h1>Tentang Saya</h1>
+    <p>Kenalan lebih dekat dengan Azka Firzy Santoso</p>
+  </div>
+
+  <div class="container">
+    <div class="card">
+      <div class="card-title">Perkenalan</div>
+      <p>Halo! Nama saya <strong>Azka Firzy Santoso</strong>, siswa kelas XI-B IPA di SMA Negeri 74 Jakarta. Saya lahir dan besar di Jakarta dan tertarik dengan teknologi.</p>
+      <p style="margin-top:10px">Impian saya adalah kuliah di jurusan Teknik Pertambangan.</p>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Data Diri</div>
+      <ul class="data-list">
+        <li><span class="label">Nama</span><span class="value">Azka Firzy </span></li>
+        <li><span class="label">Sekolah</span><span class="value">SMA Negeri 74 Jakarta</span></li>
+        <li><span class="label">Kelas</span><span class="value">XI-B IPA</span></li>
+        <li><span class="label">Domisili</span><span class="value">Jakarta Selatan</span></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Hobi</div>
+      <div class="hobi-grid">
+        <span class="hobi-tag">💻 Coding</span>
+        <span class="hobi-tag">🎮 Gaming</span>
+        <span class="hobi-tag">Futsal</span>
+      </div>
+    </div>
+  </div>
+
+  <footer>@azkafirzy2008 &mdash; 2025</footer>
+
+</body>
+</html>
